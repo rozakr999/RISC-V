@@ -1,0 +1,13 @@
+/Lab5.runs/
+/Lab5.gen/
+/Lab5.ip_user_files/
+/Lab5.tmp/
+/Lab5.sim/
+/Lab5.cache/
+/Lab5.hw/
+/.Xil/
+/NA/
+
+*.log
+*.jou
+*.str

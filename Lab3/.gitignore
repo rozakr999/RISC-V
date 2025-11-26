@@ -1,0 +1,13 @@
+/Lab3.runs/
+/Lab3.gen/
+/Lab3.ip_user_files/
+/Lab3.tmp/
+/Lab3.sim/
+/Lab3.cache/
+/Lab3.hw/
+/.Xil/
+/NA/
+
+*.log
+*.jou
+*.str

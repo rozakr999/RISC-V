@@ -1,0 +1,13 @@
+/Lab7.runs/
+/Lab7.gen/
+/Lab7.ip_user_files/
+/Lab7.tmp/
+/Lab7.sim/
+/Lab7.cache/
+/Lab7.hw/
+/.Xil/
+/NA/
+
+*.log
+*.jou
+*.str

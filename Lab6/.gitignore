@@ -1,0 +1,13 @@
+/Lab6.runs/
+/Lab6.gen/
+/Lab6.ip_user_files/
+/Lab6.tmp/
+/Lab6.sim/
+/Lab6.cache/
+/Lab6.hw/
+/.Xil/
+/NA/
+
+*.log
+*.jou
+*.str

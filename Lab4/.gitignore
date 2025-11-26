@@ -1,0 +1,13 @@
+/Lab4.runs/
+/Lab4.gen/
+/Lab4.ip_user_files/
+/Lab4.tmp/
+/Lab4.sim/
+/Lab4.cache/
+/Lab4.hw/
+/.Xil/
+/NA/
+
+*.log
+*.jou
+*.str
